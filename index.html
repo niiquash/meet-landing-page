@@ -21,83 +21,86 @@
   </head>
   <body>
     <header class="header">
-      <div class="header__logo-container">
-        <img class="header__logo" src="./assets/logo.svg" alt="" />
-      </div>
-      <section class="header__hero-section">
-        <img
-          class="header__hero-image--mobile"
-          src="./assets/tablet/image-hero.png"
-          alt="profile photos of many individuals."
-        />
-        <article class="header__hero-section-text">
-          <img
-            class="header__hero-image--desktop-left"
-            src="./assets/desktop/image-hero-left.png"
-            alt="profile photos of many individuals."
-          />
-          <h1 class="header__hero-section-headline">Group Chat for Everyone</h1>
-          <p class="header__hero-section-intro">
-            Meet makes it easy to connect with others face-to-face virtually and
-            collaborate across any device.
-          </p>
-          <div class="header__hero-buttons">
-            <button class="header__hero-download-button">
-              Download <span>v1.3</span>
-            </button>
-            <button class="header__hero-question-button">What is it?</button>
-          </div>
-          <img
-            class="header__hero-image--desktop-right"
-            src="./assets/desktop/image-hero-right.png"
-            alt="profile photos of many individuals."
-          />
-        </article>
-      </section>
+      <img class="header__logo" src="./assets/logo.svg" alt="Meet" />
     </header>
-    <main class="main">
-      <header class="main__number-heading">
-        <div class="main__number-heading-vertical"></div>
-        <span class="main__number-heading-digit">01</span>
-      </header>
-      <div class="main__images-container">
+    <section class="hero">
+      <img
+        class="hero__image hero__image--mobile"
+        src="./assets/tablet/image-hero.png"
+        alt="profile photos of many individuals."
+      />
+      <img
+        class="hero__image hero__image--desktop-left"
+        src="./assets/desktop/image-hero-left.png"
+        alt="profile photos of many individuals."
+      />
+      <article class="hero__content">
+        <h1 class="hero__title">Group Chat for Everyone</h1>
+        <p class="hero__description">
+          Meet makes it easy to connect with others face-to-face virtually and
+          collaborate across any device.
+        </p>
+        <div class="hero__actions">
+          <button class="button button--primary">
+            Download <span class="button__version">v1.3</span>
+          </button>
+          <button class="button button--secondary">What is it?</button>
+        </div>
+      </article>
+      <img
+        class="hero__image hero__image--desktop-right"
+        src="./assets/desktop/image-hero-right.png"
+        alt="profile photos of many individuals."
+      />
+    </section>
+    <main class="features">
+      <div class="section-number" aria-hidden="true">
+        <span class="section-number__digit">01</span>
+      </div>
+      <div class="features__gallery">
         <img
+          class="features__image"
           src="./assets/desktop/image-woman-in-videocall.jpg"
           alt="A woman in a video call"
         />
         <img
+          class="features__image"
           src="./assets/desktop/image-women-videochatting.jpg"
           alt="A group of women videochatting"
         />
         <img
+          class="features__image"
           src="./assets/desktop/image-men-in-meeting.jpg"
           alt="Men in a meeting"
         />
-        <img src="./assets/desktop/image-man-texting.jpg" alt="A man texting" />
+        <img
+          class="features__image"
+          src="./assets/desktop/image-man-texting.jpg"
+          alt="A man texting"
+        />
       </div>
-      <article class="main__details">
-        <h3 class="main__subtitle">Built for modern use</h3>
-        <h2 class="main__headline">Smarter meetings, all in one place</h2>
-        <p class="main__text">
+      <article class="features__content">
+        <p class="features__eyebrow">Built for modern use</p>
+        <h2 class="features__title">Smarter meetings, all in one place</h2>
+        <p class="features__description">
           Send messages, share files, show your screen, and record your meetings
           — all in one workspace. Control who can join with invite-only team
           access, data encryption, and data export.
         </p>
       </article>
     </main>
-    <footer>
-      <header class="footer__number-heading">
-        <div class="footer__number-heading-vertical"></div>
-        <span class="footer__number-heading-digit">02</span>
-      </header>
-      <article>
+    <footer class="footer">
+      <div class="section-number" aria-hidden="true">
+        <span class="section-number__digit">02</span>
+      </div>
+      <article class="footer__content">
         <h2 class="footer__title">Experience more together</h2>
-        <p class="footer__text">
+        <p class="footer__description">
           Stay connected with reliable HD meetings and unlimited one-on-one and
           group video sessions.
         </p>
-        <button class="footer__download-button">
-          Download <span>v1.3</span>
+        <button class="button button--secondary">
+          Download <span class="button__version">v1.3</span>
         </button>
       </article>
     </footer>
