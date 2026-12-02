@@ -1,0 +1,14 @@
+@use "mixins" as *;
+
+.header {
+  height: 76px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+@include desktop {
+  .header {
+    height: 108px;
+  }
+}

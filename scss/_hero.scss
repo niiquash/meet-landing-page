@@ -1,0 +1,24 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.hero {
+  padding-block: $spacing-800;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+
+  &__image {
+    max-width: none;
+    height: auto;
+
+    &--mobile {
+      width: 107%;
+    }
+
+    &--desktop-left,
+    &--desktop-right {
+      display: none;
+    }
+  }
+}
