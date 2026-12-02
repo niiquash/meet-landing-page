@@ -1,0 +1,48 @@
+@use "variables" as *;
+
+@mixin text-preset-1 {
+  font-size: $fs-400;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-0;
+}
+
+@mixin text-preset-2 {
+  font-size: $fs-250;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-0;
+}
+
+@mixin text-preset-3 {
+  font-size: $fs-100;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-4;
+}
+
+@mixin text-preset-4 {
+  font-size: $fs-125;
+  font-weight: $fw-medium;
+  line-height: $lh-110;
+  letter-spacing: $ls-0;
+}
+
+@mixin text-preset-5 {
+  font-size: $fs-100;
+  font-weight: $fw-black;
+  line-height: $lh-150;
+  letter-spacing: $ls-0;
+}
+
+@mixin tablet {
+  @media (min-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
