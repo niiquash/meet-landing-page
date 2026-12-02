@@ -35,6 +35,13 @@
   letter-spacing: $ls-0;
 }
 
+@mixin text-preset-6 {
+  font-size: $fs-100;
+  font-weight: $fw-medium;
+  line-height: $lh-150;
+  letter-spacing: $ls-0;
+}
+
 @mixin tablet {
   @media (min-width: $breakpoint-tablet) {
     @content;

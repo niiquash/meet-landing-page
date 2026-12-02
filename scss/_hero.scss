@@ -5,6 +5,7 @@
   padding-block: $spacing-800;
   display: flex;
   flex-direction: column;
+  gap: $spacing-600;
   align-items: center;
   overflow: hidden;
 
@@ -20,5 +21,30 @@
     &--desktop-right {
       display: none;
     }
+  }
+
+  &__content {
+    text-align: center;
+    padding-inline: 2.25rem;
+  }
+
+  &__title {
+    @include text-preset-2;
+    color: $color-slate-900;
+    text-wrap: balance;
+  }
+
+  &__description {
+    margin-top: $spacing-300;
+    @include text-preset-6;
+    color: $color-slate-600;
+  }
+
+  &__actions {
+    margin-top: $spacing-300;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-200;
   }
 }

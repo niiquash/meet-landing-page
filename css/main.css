@@ -32,6 +32,9 @@ button {
   justify-content: center;
   align-items: flex-end;
 }
+.header__logo {
+  width: 118px;
+}
 
 @media (min-width: 1440px) {
   .header {
@@ -42,6 +45,7 @@ button {
   padding-block: 4rem;
   display: flex;
   flex-direction: column;
+  gap: 3rem;
   align-items: center;
   overflow: hidden;
 }
@@ -54,6 +58,33 @@ button {
 }
 .hero__image--desktop-left, .hero__image--desktop-right {
   display: none;
+}
+.hero__content {
+  text-align: center;
+  padding-inline: 2.25rem;
+}
+.hero__title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: normal;
+  color: #28283d;
+  text-wrap: balance;
+}
+.hero__description {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #87879d;
+}
+.hero__actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
 }
 
 /*# sourceMappingURL=main.css.map */

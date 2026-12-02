@@ -5,6 +5,10 @@
   display: flex;
   justify-content: center;
   align-items: flex-end;
+
+  &__logo {
+    width: 118px;
+  }
 }
 
 @include desktop {
