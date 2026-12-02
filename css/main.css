@@ -107,4 +107,36 @@ button {
   background-color: #855fb1;
 }
 
+.features {
+  padding-block: 2rem 4rem;
+  padding-inline: 2rem;
+}
+
+.section-number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.section-number::before {
+  content: " ";
+  display: block;
+  width: 1px;
+  height: 80px;
+  border-left: 1px solid #d1d1df;
+}
+.section-number__digit {
+  width: 56px;
+  height: 56px;
+  border: 1px solid #d1d1df;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #87879d;
+}
+
 /*# sourceMappingURL=main.css.map */
