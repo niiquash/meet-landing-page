@@ -87,4 +87,24 @@ button {
   gap: 1rem;
 }
 
+.button {
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 29px;
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #fafafa;
+}
+.button--primary {
+  background-color: #4d96a9;
+}
+.button__version {
+  color: #8fe3f9;
+}
+.button--secondary {
+  background-color: #855fb1;
+}
+
 /*# sourceMappingURL=main.css.map */

@@ -1,0 +1,22 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.button {
+  border: none;
+  padding: $spacing-200 $spacing-500;
+  border-radius: 29px;
+  @include text-preset-5;
+  color: $color-white;
+
+  &--primary {
+    background-color: $color-cyan-600;
+  }
+
+  &__version {
+    color: $color-cyan-300;
+  }
+
+  &--secondary {
+    background-color: $color-purple-600;
+  }
+}
