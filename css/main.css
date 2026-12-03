@@ -111,6 +111,43 @@ button {
   padding-block: 2rem 4rem;
   padding-inline: 2rem;
 }
+.features__gallery {
+  margin-top: 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 1rem;
+}
+.features__image {
+  border-radius: 8px;
+}
+.features__content {
+  margin-top: 4rem;
+  text-align: center;
+}
+.features__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #4d96a9;
+}
+.features__title {
+  margin-top: 0.5rem;
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: normal;
+  color: #28283d;
+}
+.features__description {
+  margin-top: 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #87879d;
+}
 
 .section-number {
   display: flex;

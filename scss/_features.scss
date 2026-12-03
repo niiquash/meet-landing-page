@@ -4,6 +4,40 @@
 .features {
   padding-block: $spacing-400 $spacing-800;
   padding-inline: $spacing-400;
+
+  &__gallery {
+    margin-top: $spacing-800;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: $spacing-200;
+  }
+
+  &__image {
+    border-radius: 8px;
+  }
+
+  &__content {
+    margin-top: $spacing-800;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    @include mobile-text-preset-3();
+    text-transform: uppercase;
+    color: $color-cyan-600;
+  }
+
+  &__title {
+    margin-top: $spacing-100;
+    @include mobile-text-preset-2();
+    color: $color-slate-900;
+  }
+
+  &__description {
+    margin-top: $spacing-400;
+    @include text-preset-6();
+    color: $color-slate-600;
+  }
 }
 
 .section-number {

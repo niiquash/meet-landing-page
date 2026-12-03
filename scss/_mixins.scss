@@ -14,8 +14,22 @@
   letter-spacing: $ls-0;
 }
 
+@mixin mobile-text-preset-2 {
+  font-size: $fs-200;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-0;
+}
+
 @mixin text-preset-3 {
   font-size: $fs-100;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-4;
+}
+
+@mixin mobile-text-preset-3 {
+  font-size: $fs-75;
   font-weight: $fw-black;
   line-height: $lh-110;
   letter-spacing: $ls-4;
