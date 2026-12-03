@@ -9,4 +9,23 @@
     padding: $spacing-800 $spacing-400;
     background-color: $color-cyan-600;
   }
+
+  &__title {
+    @include mobile-text-preset-2();
+    color: $color-white;
+  }
+
+  &__description {
+    margin-top: $spacing-300;
+    @include text-preset-6();
+    color: $color-white;
+  }
+
+  .button {
+    margin-top: $spacing-300;
+
+    &__version {
+      color: $color-purple-300;
+    }
+  }
 }

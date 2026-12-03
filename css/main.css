@@ -185,5 +185,26 @@ button {
   padding: 4rem 2rem;
   background-color: #4d96a9;
 }
+.footer__title {
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: normal;
+  color: #fafafa;
+}
+.footer__description {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #fafafa;
+}
+.footer .button {
+  margin-top: 1.5rem;
+}
+.footer .button__version {
+  color: #d9b8ff;
+}
 
 /*# sourceMappingURL=main.css.map */
