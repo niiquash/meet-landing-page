@@ -7,7 +7,12 @@
   &__content {
     margin-top: -28px;
     padding: $spacing-800 $spacing-400;
-    background-color: $color-cyan-600;
+
+    background-image:
+      linear-gradient(rgba($color-cyan-600, 0.9), rgba($color-cyan-600, 0.9)),
+      url("../assets/mobile/image-footer.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
   }
 
   &__title {

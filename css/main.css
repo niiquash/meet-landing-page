@@ -183,7 +183,9 @@ button {
 .footer__content {
   margin-top: -28px;
   padding: 4rem 2rem;
-  background-color: #4d96a9;
+  background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url("../assets/mobile/image-footer.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 .footer__title {
   font-size: 2rem;
