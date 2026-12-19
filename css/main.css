@@ -177,6 +177,11 @@ button {
   color: #87879d;
 }
 
+@media (min-width: 768px) {
+  .features {
+    padding-top: 3.5rem;
+  }
+}
 .footer {
   text-align: center;
 }
@@ -185,7 +190,12 @@ button {
   padding: 4rem 2rem;
   background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url("../assets/mobile/image-footer.jpg");
   background-size: cover;
+  background-position: center top;
   background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
 }
 .footer__title {
   font-size: 2rem;
@@ -195,18 +205,31 @@ button {
   color: #fafafa;
 }
 .footer__description {
-  margin-top: 1.5rem;
   font-size: 1rem;
   font-weight: 500;
   line-height: 150%;
   letter-spacing: normal;
   color: #fafafa;
 }
-.footer .button {
-  margin-top: 1.5rem;
-}
 .footer .button__version {
   color: #d9b8ff;
+}
+
+@media (min-width: 768px) {
+  .footer__title {
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 110%;
+    letter-spacing: normal;
+  }
+  .footer__content {
+    background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url("../assets/desktop/image-footer.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .footer__description {
+    width: 504px;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */

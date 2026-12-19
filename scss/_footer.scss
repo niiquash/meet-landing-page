@@ -12,7 +12,13 @@
       linear-gradient(rgba($color-cyan-600, 0.9), rgba($color-cyan-600, 0.9)),
       url("../assets/mobile/image-footer.jpg");
     background-size: cover;
+    background-position: center top;
     background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-300;
   }
 
   &__title {
@@ -21,16 +27,34 @@
   }
 
   &__description {
-    margin-top: $spacing-300;
     @include text-preset-6();
     color: $color-white;
   }
 
   .button {
-    margin-top: $spacing-300;
-
     &__version {
       color: $color-purple-300;
+    }
+  }
+}
+
+@include tablet {
+  .footer {
+    &__title {
+      @include tablet-text-preset-2();
+    }
+
+    &__content {
+      background-image:
+        linear-gradient(rgba($color-cyan-600, 0.9), rgba($color-cyan-600, 0.9)),
+        url("../assets/desktop/image-footer.jpg");
+      background-size: cover;
+      // background-position: center top;
+      background-repeat: no-repeat;
+    }
+
+    &__description {
+      width: 504px;
     }
   }
 }

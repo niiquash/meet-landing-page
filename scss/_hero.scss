@@ -2,7 +2,7 @@
 @use "mixins" as *;
 
 .hero {
-  padding-block: $spacing-800;
+  padding: $spacing-800 $spacing-400;
   display: flex;
   flex-direction: column;
   gap: $spacing-600;
@@ -46,5 +46,11 @@
     flex-direction: column;
     align-items: center;
     gap: $spacing-200;
+  }
+}
+
+@include tablet {
+  .hero {
+    gap: $spacing-900;
   }
 }

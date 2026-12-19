@@ -40,3 +40,9 @@
     color: $color-slate-600;
   }
 }
+
+@include tablet {
+  .features {
+    padding-top: $spacing-700;
+  }
+}
