@@ -1,18 +1,1 @@
 @use "mixins" as *;
-
-.header {
-  height: 76px;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-
-  &__logo {
-    width: 118px;
-  }
-}
-
-@include desktop {
-  .header {
-    height: 108px;
-  }
-}
