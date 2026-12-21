@@ -1,2 +1,30 @@
 @use "variables" as *;
 @use "mixins" as *;
+
+.section-number {
+  position: relative;
+  margin-block-start: 80px;
+  margin-inline: auto;
+
+  border: 1px solid $color-slate-300;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @include text-preset-5;
+  color: $color-slate-600;
+}
+
+.section-number::before {
+  content: "";
+  width: 1px;
+  height: 80px;
+  background-color: $color-slate-300;
+
+  position: absolute;
+  bottom: 100%;
+}
