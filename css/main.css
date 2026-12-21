@@ -27,209 +27,54 @@ button {
 }
 
 .header {
-  height: 76px;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
+  padding: 3rem 5rem 0 5rem;
 }
 .header__logo {
   width: 118px;
+  justify-self: center;
 }
 
 @media (min-width: 1440px) {
   .header {
-    height: 108px;
+    padding-top: 5rem;
   }
 }
 .hero {
-  padding-block: 4rem;
+  margin-top: 4rem;
   display: flex;
   flex-direction: column;
-  gap: 3rem;
   align-items: center;
+  gap: 3rem;
   overflow: hidden;
 }
 .hero__image {
-  max-width: none;
   height: auto;
 }
 .hero__image--mobile {
-  width: 107%;
+  width: 115%;
+  max-width: none;
 }
 .hero__image--desktop-left, .hero__image--desktop-right {
   display: none;
 }
 .hero__content {
+  padding-inline: 35px;
   text-align: center;
-  padding-inline: 2.25rem;
-}
-.hero__title {
-  font-size: 2.5rem;
-  font-weight: 900;
-  line-height: 110%;
-  letter-spacing: normal;
-  color: #28283d;
-  text-wrap: balance;
-}
-.hero__description {
-  margin-top: 1.5rem;
-  font-size: 1rem;
-  font-weight: 500;
-  line-height: 150%;
-  letter-spacing: normal;
-  color: #87879d;
-}
-.hero__actions {
-  margin-top: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-}
-
-.button {
-  border: none;
-  padding: 1rem 2.5rem;
-  border-radius: 29px;
-  font-size: 1rem;
-  font-weight: 900;
-  line-height: 150%;
-  letter-spacing: normal;
-  color: #fafafa;
-}
-.button--primary {
-  background-color: #4d96a9;
-}
-.button__version {
-  color: #8fe3f9;
-}
-.button--secondary {
-  background-color: #855fb1;
-}
-
-.section-number {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.section-number::before {
-  content: " ";
-  display: block;
-  width: 1px;
-  height: 80px;
-  border-left: 1px solid #d1d1df;
-}
-.section-number__digit {
-  width: 56px;
-  height: 56px;
-  border: 1px solid #d1d1df;
-  border-radius: 50%;
-  background-color: #fafafa;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 1rem;
-  font-weight: 900;
-  line-height: 150%;
-  letter-spacing: normal;
-  color: #87879d;
-}
-
-.features {
-  padding-block: 2rem 4rem;
-  padding-inline: 2rem;
-}
-.features__gallery {
-  margin-top: 4rem;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-gap: 1rem;
-}
-.features__image {
-  border-radius: 8px;
-}
-.features__content {
-  margin-top: 4rem;
-  text-align: center;
-}
-.features__eyebrow {
-  font-size: 0.75rem;
-  font-weight: 900;
-  line-height: 110%;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: #4d96a9;
-}
-.features__title {
-  margin-top: 0.5rem;
-  font-size: 2rem;
-  font-weight: 900;
-  line-height: 110%;
-  letter-spacing: normal;
-  color: #28283d;
-}
-.features__description {
-  margin-top: 2rem;
-  font-size: 1rem;
-  font-weight: 500;
-  line-height: 150%;
-  letter-spacing: normal;
-  color: #87879d;
-}
-
-@media (min-width: 768px) {
-  .features {
-    padding-top: 3.5rem;
-  }
-}
-.footer {
-  text-align: center;
-}
-.footer__content {
-  margin-top: -28px;
-  padding: 4rem 2rem;
-  background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url("../assets/mobile/image-footer.jpg");
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1.5rem;
 }
-.footer__title {
-  font-size: 2rem;
+.hero__title {
+  font-size: 4rem;
   font-weight: 900;
   line-height: 110%;
   letter-spacing: normal;
-  color: #fafafa;
 }
-.footer__description {
-  font-size: 1rem;
-  font-weight: 500;
-  line-height: 150%;
-  letter-spacing: normal;
-  color: #fafafa;
-}
-.footer .button__version {
-  color: #d9b8ff;
-}
-
-@media (min-width: 768px) {
-  .footer__title {
-    font-size: 2.25rem;
-    font-weight: 900;
-    line-height: 110%;
-    letter-spacing: normal;
-  }
-  .footer__content {
-    background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url("../assets/desktop/image-footer.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
-  }
-  .footer__description {
-    width: 504px;
-  }
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 
 /*# sourceMappingURL=main.css.map */

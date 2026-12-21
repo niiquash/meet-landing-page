@@ -1,1 +1,17 @@
 @use "mixins" as *;
+@use "variables" as *;
+
+.header {
+  padding: $spacing-600 $spacing-1000 0 $spacing-1000;
+
+  &__logo {
+    width: 118px;
+    justify-self: center;
+  }
+}
+
+@include desktop {
+  .header {
+    padding-top: $spacing-1000;
+  }
+}
