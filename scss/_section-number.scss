@@ -2,6 +2,7 @@
 @use "mixins" as *;
 
 .section-number {
+  background-color: $color-white;
   position: relative;
   margin-block-start: 80px;
   margin-inline: auto;

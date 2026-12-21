@@ -1,2 +1,37 @@
 @use "variables" as *;
 @use "mixins" as *;
+
+.footer {
+  margin-top: -28px;
+  padding: $spacing-800 $spacing-400;
+  text-align: center;
+
+  background-image:
+    linear-gradient(rgba($color-cyan-600, 0.85), rgba($color-cyan-600, 0.85)),
+    url("../assets/mobile/image-footer.jpg");
+
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-300;
+  }
+
+  &__title {
+    @include mobile-text-preset-2;
+    color: $color-white;
+  }
+
+  &__description {
+    @include text-preset-6;
+    color: $color-white;
+  }
+
+  .button__version {
+    color: $color-purple-300;
+  }
+}

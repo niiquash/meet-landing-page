@@ -4,10 +4,43 @@
 
 .features {
   margin-top: $spacing-400;
+  padding: $spacing-400 $spacing-400 $spacing-800 $spacing-400;
   text-align: center;
 
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: $spacing-800;
+
+  &__gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $spacing-200;
+  }
+
+  &__image {
+    border-radius: 8px;
+  }
+
+  &__content {
+    // Nothing here yet
+  }
+
+  &__eyebrow {
+    text-transform: uppercase;
+    @include mobile-text-preset-3;
+    color: $color-cyan-600;
+  }
+
+  &__title {
+    margin-top: $spacing-200;
+    @include mobile-text-preset-2;
+    color: $color-slate-900;
+  }
+
+  &__description {
+    margin-top: $spacing-400;
+    @include text-preset-6;
+    color: $color-slate-600;
+  }
 }

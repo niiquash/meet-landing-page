@@ -109,6 +109,7 @@ button {
 }
 
 .section-number {
+  background-color: #fafafa;
   position: relative;
   margin-block-start: 80px;
   margin-inline: auto;
@@ -137,11 +138,77 @@ button {
 
 .features {
   margin-top: 2rem;
+  padding: 2rem 2rem 4rem 2rem;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 4rem;
+}
+.features__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.features__image {
+  border-radius: 8px;
+}
+.features__eyebrow {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: 4px;
+  color: #4d96a9;
+}
+.features__title {
+  margin-top: 1rem;
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: normal;
+  color: #28283d;
+}
+.features__description {
+  margin-top: 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #87879d;
+}
+
+.footer {
+  margin-top: -28px;
+  padding: 4rem 2rem;
+  text-align: center;
+  background-image: linear-gradient(rgba(77, 150, 169, 0.85), rgba(77, 150, 169, 0.85)), url("../assets/mobile/image-footer.jpg");
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+}
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+.footer__title {
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 110%;
+  letter-spacing: normal;
+  color: #fafafa;
+}
+.footer__description {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 150%;
+  letter-spacing: normal;
+  color: #fafafa;
+}
+.footer .button__version {
+  color: #d9b8ff;
 }
 
 /*# sourceMappingURL=main.css.map */
