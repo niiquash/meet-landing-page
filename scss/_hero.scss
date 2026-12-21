@@ -35,11 +35,19 @@
   }
 
   &__title {
-    @include text-preset-1;
+    @include text-preset-2;
+    text-wrap: balance;
+    color: $color-slate-900;
+  }
+
+  &__description {
+    @include text-preset-6;
+    color: $color-slate-600;
   }
 
   &__actions {
     display: flex;
+    align-items: center;
     flex-direction: column;
     gap: $spacing-200;
   }
