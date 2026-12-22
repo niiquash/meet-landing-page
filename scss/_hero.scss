@@ -80,4 +80,40 @@
 }
 
 @include desktop {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+
+    &__image {
+      &--mobile {
+        display: none;
+      }
+
+      &--desktop-left,
+      &--desktop-right {
+        display: block;
+      }
+
+      &--desktop-right {
+        margin-top: 57px;
+        margin-right: -25px;
+      }
+
+      &--desktop-left {
+        margin-left: -25px;
+      }
+    }
+
+    &__content {
+      gap: $spacing-400;
+    }
+
+    &__title {
+      @include text-preset-1;
+    }
+
+    &__description {
+      @include desktop-text-preset-4;
+    }
+  }
 }

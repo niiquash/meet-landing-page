@@ -109,6 +109,40 @@ button {
     gap: 17px;
   }
 }
+@media (min-width: 1440px) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .hero__image--mobile {
+    display: none;
+  }
+  .hero__image--desktop-left, .hero__image--desktop-right {
+    display: block;
+  }
+  .hero__image--desktop-right {
+    margin-top: 57px;
+    margin-right: -25px;
+  }
+  .hero__image--desktop-left {
+    margin-left: -25px;
+  }
+  .hero__content {
+    gap: 2rem;
+  }
+  .hero__title {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 110%;
+    letter-spacing: normal;
+  }
+  .hero__description {
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 150%;
+    letter-spacing: normal;
+  }
+}
 .button {
   border: none;
   cursor: pointer;

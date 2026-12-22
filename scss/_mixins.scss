@@ -56,6 +56,13 @@
   letter-spacing: $ls-0;
 }
 
+@mixin desktop-text-preset-4 {
+  font-size: $fs-18;
+  font-weight: $fw-medium;
+  line-height: $lh-150;
+  letter-spacing: $ls-0;
+}
+
 @mixin text-preset-5 {
   font-size: $fs-16;
   font-weight: $fw-black;
