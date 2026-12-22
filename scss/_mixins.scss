@@ -7,6 +7,13 @@
   letter-spacing: $ls-0;
 }
 
+@mixin tablet-text-preset-1 {
+  font-size: $fs-48;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-0;
+}
+
 @mixin text-preset-2 {
   font-size: $fs-40;
   font-weight: $fw-black;

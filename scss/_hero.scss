@@ -27,6 +27,7 @@
   &__content {
     padding-inline: 35px;
     text-align: center;
+    max-width: 448.3px;
 
     display: flex;
     flex-direction: column;
@@ -54,6 +55,28 @@
 }
 
 @include tablet {
+  .hero {
+    gap: $spacing-900;
+
+    &__image {
+      &--mobile {
+        width: 107%;
+      }
+    }
+
+    &__content {
+      padding-inline: 0;
+    }
+
+    &__title {
+      @include tablet-text-preset-1;
+    }
+
+    &__actions {
+      flex-direction: row;
+      gap: 17px;
+    }
+  }
 }
 
 @include desktop {
