@@ -165,7 +165,7 @@ button {
 }
 
 .section-number {
-  background-color: #fafafa;
+  background-color: #fff;
   position: relative;
   margin-block-start: 80px;
   margin-inline: auto;
@@ -209,6 +209,13 @@ button {
 .features__image {
   border-radius: 8px;
 }
+.features__content {
+  max-width: 504px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
 .features__eyebrow {
   text-transform: uppercase;
   font-size: 0.75rem;
@@ -218,7 +225,6 @@ button {
   color: #4d96a9;
 }
 .features__title {
-  margin-top: 1rem;
   font-size: 2rem;
   font-weight: 900;
   line-height: 110%;
@@ -226,7 +232,7 @@ button {
   color: #28283d;
 }
 .features__description {
-  margin-top: 2rem;
+  margin-top: 1rem;
   font-size: 1rem;
   font-weight: 500;
   line-height: 150%;
@@ -234,6 +240,35 @@ button {
   color: #87879d;
 }
 
+@media (min-width: 768px) {
+  .features {
+    margin-top: 4rem;
+    padding: 3.5rem 2rem 4rem 2rem;
+  }
+  .features__gallery {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+  .features__eyebrow {
+    font-size: 0.875rem;
+    font-weight: 900;
+    line-height: 110%;
+    letter-spacing: 4px;
+  }
+  .features__title {
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 110%;
+    letter-spacing: normal;
+    padding-inline: 30px;
+  }
+  .features__description {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 150%;
+    letter-spacing: normal;
+  }
+}
 .footer {
   margin-top: -28px;
   padding: 4rem 2rem;

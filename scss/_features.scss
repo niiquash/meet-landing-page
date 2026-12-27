@@ -23,7 +23,11 @@
   }
 
   &__content {
-    // Nothing here yet
+    max-width: 504px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: $spacing-200;
   }
 
   &__eyebrow {
@@ -33,14 +37,41 @@
   }
 
   &__title {
-    margin-top: $spacing-200;
     @include mobile-text-preset-2;
     color: $color-slate-900;
   }
 
   &__description {
-    margin-top: $spacing-400;
+    margin-top: $spacing-200;
     @include text-preset-6;
     color: $color-slate-600;
   }
+}
+
+@include tablet {
+  .features {
+    margin-top: $spacing-800;
+    padding: $spacing-700 $spacing-400 $spacing-800 $spacing-400;
+
+    &__gallery {
+      grid-template-columns: repeat(4, 1fr);
+      gap: $spacing-300;
+    }
+
+    &__eyebrow {
+      @include tablet-text-preset-3;
+    }
+
+    &__title {
+      @include tablet-text-preset-2;
+      padding-inline: 30px;
+    }
+
+    &__description {
+      @include text-preset-6;
+    }
+  }
+}
+
+@include desktop {
 }

@@ -42,6 +42,13 @@
   letter-spacing: $ls-4;
 }
 
+@mixin tablet-text-preset-3 {
+  font-size: $fs-14;
+  font-weight: $fw-black;
+  line-height: $lh-110;
+  letter-spacing: $ls-4;
+}
+
 @mixin mobile-text-preset-3 {
   font-size: $fs-12;
   font-weight: $fw-black;
